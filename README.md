@@ -12,7 +12,7 @@
 
 <br>
 
-[![Descarregar](https://img.shields.io/badge/DESCARREGAR-v0.6.8-111111?style=for-the-badge&logo=apple&logoColor=white)](../../releases/latest)
+[![Descarregar](https://img.shields.io/badge/DESCARREGAR-v0.6.9-111111?style=for-the-badge&logo=apple&logoColor=white)](../../releases/latest)
 [![Site](https://img.shields.io/badge/SITE-lestatpirate.github.io%2Ftoth-111111?style=for-the-badge&logo=github&logoColor=white)](https://lestatpirate.github.io/toth/)
 [![Licença](https://img.shields.io/badge/LICEN%C3%87A-MIT-111111?style=for-the-badge)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-15%2B-111111?style=for-the-badge&logo=apple&logoColor=white)](#instalação)
@@ -68,7 +68,14 @@ O **Toth** é uma app nativa para Mac, escrita em Swift puro, que junta num só 
 - **Nitidez de píxel.** Captura e gravação à resolução nativa do ecrã, zoom 1:1 em píxeis do ecrã, H.264 com débito alto. O que vê é o que fica.
 - **Privacidade verificável.** O único pedido de rede é a procura de atualizações (desligável), as versões são verificadas por SHA-256 e assinatura, e o código é aberto.
 
-### Novidades da versão 0.6.8
+### Novidades da versão 0.6.9
+
+| | |
+|---|---|
+| **Ícone novo** | Toth gravado numa parede de arenito, como um relevo egípcio. O anterior continua em *Preferências* → **Ícone da aplicação**, com o nome «Clássico». |
+| **Ícone na barra de menus** | O ícone da app toma o lugar da câmara e acompanha o que escolher nas *Preferências*. |
+
+#### 0.6.8 — Sombras das janelas e seletor por cima de tudo
 
 As capturas trazem as sombras das janelas, tal como se veem no ecrã, e o seletor de área funciona por cima de apps que não largam a vez.
 
@@ -111,7 +118,7 @@ As capturas trazem as sombras das janelas, tal como se veem no ecrã, e o seleto
 |---|---|
 | **A ferramenta fica ativa** | Depois de desenhar, a ferramenta continua escolhida: outra seta, outro balão, outro carimbo, sem voltar à barra. Só se sai com **Esc** ou escolhendo outra. O objeto acabado de pôr ajusta-se sem sair: alças, duplo clique para editar o texto, e texto, balão, carimbo e etapa arrastam-se pelo corpo (⌥ desenha por cima). |
 | **Miniaturas com botões** | Ao passar o rato numa miniatura da faixa aparecem **ocultar** e **Lixo**. Com a miniatura clicada, **⌫** ou **⌘⌫** apagam. O que se escolhe na biblioteca fica na **primeira posição** da faixa. |
-| **Ícone à escolha** | Preferências → **Ícone da aplicação**: o original, quatro alternativos ou qualquer imagem sua, ajustada ao formato do macOS. Aparece no Dock, no Finder e no Stage Manager, e no ecrã sem captura. |
+| **Ícone à escolha** | Preferências → **Ícone da aplicação**: o original, cinco alternativos ou qualquer imagem sua, ajustada ao formato do macOS. Aparece no Dock, no Finder e no Stage Manager, e no ecrã sem captura. |
 | **Copiar tudo, colar elementos** | Para outras apps vai a imagem final; dentro do Toth, **Colar** traz os elementos todos, editáveis: a captura de base como imagem e cada anotação por cima. |
 | **Preferências com rolagem** | A janela cabe em ecrãs pequenos. |
 | **Barra do seletor** (0.6.4) | **Capturar** passa para a esquerda e **Cancelar** para a direita. |
@@ -219,7 +226,7 @@ O Toth não tem legendas automáticas, efeitos nem transições, e não partilha
 ### Instalação
 **Requisitos:** macOS 15 ou superior (Apple Silicon e Intel; testado em Apple Silicon).
 
-1. Em [**Releases**](../../releases/latest), descarregue `Toth-0.6.8.zip` e descomprima.
+1. Em [**Releases**](../../releases/latest), descarregue `Toth-0.6.9.zip` e descomprima.
 2. Arraste `Toth.app` para **Aplicações**.
 3. **Primeira abertura (uma só vez).** A app ainda não está notarizada pela Apple, por isso o macOS mostra *“Toth” não aberto*. **Não mova para o Lixo:** clique em **OK**, abra **Definições do Sistema → Privacidade e Segurança**, desça até **Segurança**, clique em **Abrir mesmo assim** junto a “Toth” e confirme. (No macOS 14 ou anterior: botão direito → **Abrir**. No Terminal: `xattr -dr com.apple.quarantine /Applications/Toth.app`.)
 4. **Permissão guiada.** Ao abrir, o Toth verifica a **Gravação de Ecrã** e, se faltar, mostra um guia de 3 passos: **Conceder permissão** → ativar o Toth na lista → **Reiniciar o Toth**.
@@ -278,7 +285,14 @@ Só são precisas as *Command Line Tools* do macOS: `./scripts/build-app.sh` ger
 - **Pixel sharpness.** Capture and recording at the screen's native resolution, 1:1 zoom in screen pixels, high-bitrate H.264. What you see is what you keep.
 - **Verifiable privacy.** The only network request is the update check (which you can turn off), releases are verified by SHA-256 and signature, and the code is open.
 
-### What's new in 0.6.8
+### What's new in 0.6.9
+
+| | |
+|---|---|
+| **New icon** | Thoth carved into a sandstone wall, like an Egyptian relief. The previous one is still under *Preferences* → **App icon**, named “Classic”. |
+| **Icon in the menu bar** | The app's icon takes the place of the camera and follows the one you choose in *Preferences*. |
+
+#### 0.6.8 — Window shadows and selector on top of everything
 
 Captures bring the window shadows, just as you see them on screen, and the area selector works on top of apps that will not give way.
 
@@ -322,7 +336,7 @@ Captures bring the window shadows, just as you see them on screen, and the area 
 |---|---|
 | **The tool stays active** | After drawing, the tool remains selected: another arrow, another callout, another stamp, without going back to the bar. You leave only with **Esc** or by picking another. The object you just placed adjusts without leaving: handles, double-click to edit the text, and text, callouts, stamps and steps drag by their body (⌥ draws on top). |
 | **Thumbnails with buttons** | Hovering a thumbnail in the strip shows **hide** and **Trash**. With the thumbnail clicked, **⌫** or **⌘⌫** delete it. What you pick in the library takes the **first position** in the strip. |
-| **Your choice of icon** | Preferences → **App icon**: the original, four alternatives or any image of yours, fitted to the macOS shape. It shows in the Dock, the Finder and Stage Manager, and on the screen with no capture. |
+| **Your choice of icon** | Preferences → **App icon**: the original, five alternatives or any image of yours, fitted to the macOS shape. It shows in the Dock, the Finder and Stage Manager, and on the screen with no capture. |
 | **Copy all, paste elements** | Other apps get the final image; inside Toth, **Paste** brings all the elements, editable: the base capture as an image and each annotation on top. |
 | **Scrollable Preferences** | The window fits small screens. |
 | **Selector bar** (0.6.4) | **Capture** moves to the left and **Cancel** to the right. |
@@ -430,7 +444,7 @@ Toth has no automatic captions, effects or transitions, and does not share onlin
 ### Installation
 **Requirements:** macOS 15 or later (Apple Silicon and Intel; tested on Apple Silicon).
 
-1. Under [**Releases**](../../releases/latest), download `Toth-0.6.8.zip` and unzip it.
+1. Under [**Releases**](../../releases/latest), download `Toth-0.6.9.zip` and unzip it.
 2. Drag `Toth.app` to **Applications**.
 3. **First launch (once).** The app is not yet notarized by Apple, so macOS shows *“Toth” Not Opened*. **Don't move it to the Trash:** click **Done**, open **System Settings → Privacy & Security**, scroll to **Security**, click **Open Anyway** next to “Toth” and confirm. (On macOS 14 or earlier: right-click → **Open**. In Terminal: `xattr -dr com.apple.quarantine /Applications/Toth.app`.)
 4. **Guided permission.** On launch, Toth checks **Screen Recording** and, if missing, shows a 3-step guide: **Grant permission** → turn Toth on in the list → **Restart Toth**.

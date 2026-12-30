@@ -577,6 +577,7 @@ enum Translations {
         "Desinstalar o Toth…": "Uninstall Toth…",
         "Se o Toth falhar, avisa ao abrir e mostra o relatório que o macOS guardou; nada é enviado automaticamente. Desinstalar remove a app, as preferências, as caches e as permissões; as capturas só saem se o pedir.": "If Toth crashes, it tells you on the next launch and shows the report macOS saved; nothing is sent automatically. Uninstalling removes the app, preferences, caches and permissions; captures only go if you ask.",
         "Aurora": "Aurora",
+        "Clássico": "Classic",
         "Noite": "Night",
         "Índigo": "Indigo",
         "Petróleo": "Teal",

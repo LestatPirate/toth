@@ -204,7 +204,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         AppState.shared.onCapture = { [weak self] in self?.captureRegion() }
         AppState.shared.refreshLibrary()
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-        statusItem.button?.image = NSImage(systemSymbolName: "camera.viewfinder", accessibilityDescription: "Toth")
+        AppIcon.shared.statusButton = statusItem.button
 
         statusItem.menu = makeMenu()
         NSApp.mainMenu = MainMenu.build(target: self)

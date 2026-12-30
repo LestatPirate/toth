@@ -4,7 +4,7 @@
 import AppKit
 import SwiftUI
 
-/// O ícone da aplicação à escolha: o original, quatro alternativos que vêm com a app, ou uma imagem do utilizador.
+/// O ícone da aplicação à escolha: o original, cinco alternativos que vêm com a app, ou uma imagem do utilizador.
 /// A escolha fica nas preferências e a imagem personalizada é copiada (já normalizada) para
 /// `~/Library/Application Support/Toth/AppIcon-Custom.png`, por isso mantém-se entre arranques.
 ///
@@ -26,7 +26,8 @@ final class AppIcon: ObservableObject {
     /// Os que vêm com a app (ficheiros `Resources/icons/AppIcon-<Id>.png`, 512×512, já na grelha de ícones do macOS).
     static var bundled: [Option] {
         [Option(id: original, title: L("Original")), Option(id: "Aurora", title: L("Aurora")), Option(id: "Night", title: L("Noite")),
-         Option(id: "Indigo", title: L("Índigo")), Option(id: "Teal", title: L("Petróleo"))]
+         Option(id: "Indigo", title: L("Índigo")), Option(id: "Teal", title: L("Petróleo")),
+         Option(id: "Classic", title: L("Clássico"))]
     }
 
     private static let key = "appIcon"
@@ -52,6 +53,18 @@ final class AppIcon: ObservableObject {
         }
     }
 
+    /// O ícone da barra de menus: acompanha a escolha (o original tem um desenho próprio, de contorno mais forte).
+    weak var statusButton: NSStatusBarButton? { didSet { updateStatusButton() } }
+    private func updateStatusButton() {
+        guard let statusButton else { return }
+        let menu = Bundle.main.url(forResource: "menu", withExtension: "png", subdirectory: "icons").flatMap { NSImage(contentsOf: $0) }
+        let source = current == Self.original ? menu ?? AppLogo.image : image(for: current) ?? AppLogo.image
+        let icon = (source?.copy() as? NSImage) ?? NSImage(systemSymbolName: "camera.viewfinder", accessibilityDescription: "Toth")
+        icon?.size = NSSize(width: 20, height: 20)
+        icon?.accessibilityDescription = "Toth"
+        statusButton.image = icon
+    }
+
     /// Põe o ícone escolhido na app a correr e no pacote (se a escolha já não existir, volta ao original).
     /// No arranque só toca no pacote se for preciso: falta o ícone personalizado (primeira vez, ou depois de uma
     /// atualização), ou sobra (voltou-se ao original).
@@ -67,6 +80,7 @@ final class AppIcon: ObservableObject {
         current = id
         UserDefaults.standard.set(id, forKey: Self.key)
         NSApp.applicationIconImage = image
+        updateStatusButton()
         applyToBundle(id == Self.original ? nil : image)
     }
 
