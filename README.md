@@ -259,7 +259,7 @@ Se quiser ajudar a mantê-lo, pode apoiar de forma voluntária.<br>
 Só são precisas as *Command Line Tools* do macOS: `./scripts/build-app.sh` gera `dist/Toth.app` e o zip. Guia para programadores em [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). Contribuições são bem-vindas (*issue* ou *pull request*). Segurança: [SECURITY.md](SECURITY.md).
 
 ### Do mesmo autor
-**[Udjath](https://lestatpirate.github.io/udjath/pt/)**: muda a resolução do ecrã no Mac a partir da barra de menu, com reversão automática. Gratuita e livre (MIT).
+**[Udjath Resolution](https://lestatpirate.github.io/udjath/pt/)**: muda a resolução do ecrã no Mac a partir da barra de menu, com reversão automática. Gratuita e livre (MIT).
 
 **[Akheth](https://lestatpirate.github.io/akheth/pt/)**: discos NTFS (Windows) prontos para escrita no Mac assim que os ligas, sem senha a cada disco. Gratuito e livre (MIT).
 
@@ -477,7 +477,7 @@ If you would like to help keep it going, you can support it voluntarily.<br>
 Only the macOS *Command Line Tools* are needed: `./scripts/build-app.sh` produces `dist/Toth.app` and the zip. Developer guide: [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md). Contributions are welcome (*issue* or *pull request*). Security: [SECURITY.md](SECURITY.md).
 
 ### By the same author
-**[Udjath](https://lestatpirate.github.io/udjath/)**: switch your Mac's display resolution from the menu bar, with automatic revert. Free and open source (MIT).
+**[Udjath Resolution](https://lestatpirate.github.io/udjath/)**: switch your Mac's display resolution from the menu bar, with automatic revert. Free and open source (MIT).
 
 **[Akheth](https://lestatpirate.github.io/akheth/)**: Windows (NTFS) drives ready to write on the Mac as soon as you plug them in, no password for every drive. Free and open source (MIT).
 
